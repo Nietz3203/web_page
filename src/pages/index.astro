@@ -2,8 +2,9 @@
 import BaseLayout from "../layouts/BaseLayout.astro"
 import LargeNavigation from "../components/LargeNavigation.astro"
 const pageTitle = "Home"
-const captionAbout = "Self introduce roughly.\n As README!"
+const captionAbout = "A casual intro to me — consider it my personal README."
 const captionWorks = "My whole works!\n Most of them made by Unity."
+const captionUsefulPages = "A collection of useful pages, including some that helped me out a lot while I was building things."
 ---
 
 <BaseLayout pageTitle={pageTitle}>
@@ -15,8 +16,9 @@ const captionWorks = "My whole works!\n Most of them made by Unity."
   <!-- <hr class="border-1 border-indigo-900 rounded-full"> -->
   <div class="block content-center">
     <div class="block">
-      <LargeNavigation head="About" caption={captionAbout}/>
-      <LargeNavigation head="Works" caption={captionWorks}/>
+      <LargeNavigation head="About" caption={captionAbout} link="../about"/>
+      <LargeNavigation head="Works" caption={captionWorks} link="../works"/>
+      <LargeNavigation head="Useful Pages" caption={captionUsefulPages} link="../useful-pages"/>
     </div>
   </div>
 </BaseLayout>

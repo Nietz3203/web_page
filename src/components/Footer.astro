@@ -1,9 +1,14 @@
 ---
-import Social from "../components/Social.astro"
+import { Image } from "astro:assets"
+import TwitterIcon from "../assets/images/twitter-icon.png"
+// import Social from "../components/Social.astro"
 ---
 
 <footer>
-    <Social platform="x" username="l09n64OGSZ27774" />
+    <a href="https://twitter.com/l09n64OGSZ27774" target="_blank" class="socialLink ml-3">
+        <Image src={TwitterIcon} alt="Twitter" width="36" height="36"/>
+    </a>
+    <!-- <Social platform="x" username="l09n64OGSZ27774" /> -->
     <!-- <a href="#top" class="pageTopButton">TOP</a> -->
     <button id="topButton" class="pageTopButton"><span>TOP</span></button>
 </footer>

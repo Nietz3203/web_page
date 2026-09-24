@@ -1,9 +1,9 @@
 ---
-const { head, caption } = Astro.props;
+const { head, caption, link } = Astro.props;
 ---
 
 <div class="largeNav">
-    <a href="../about">
+    <a href={link}>
         <h2 class="mt-10">{head}<span></span></h2>
     </a>
     <hr class="border-1">
