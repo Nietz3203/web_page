@@ -21,6 +21,13 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: NotoSerif;
+  src: url("../assets/fonts/NotoSerifJP-VariableFont_wght.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
 html {
   background-color: #e3f0fd;
   color: rgb(0, 4, 44);
@@ -89,6 +96,13 @@ h2 {
 
 p {
   font-family: "Cprime", sans-serif;
+}
+
+.little-header {
+  font-family: "Oswald";
+  font-weight: normal;
+  font-size: xx-large;
+  margin-bottom: -1.8rem;
 }
 
 .band-area {
