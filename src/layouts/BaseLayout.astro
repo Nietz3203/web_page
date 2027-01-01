@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from "../components/Header.astro";
 import Hamburger from "../components/Hamburger.astro";
 import LangSwitch from "../components/LangSwitch.astro";
+import SpinObject from '../components/SpinObject.astro';
 import Footer from "../components/Footer.astro";
 
 const { pageTitle } = Astro.props;
@@ -25,6 +26,7 @@ const { pageTitle } = Astro.props;
     <Header />
     <Hamburger />
     <LangSwitch />
+    <!-- <SpinObject /> -->
     <h1 class="pageTitle">{pageTitle}</h1>
     <hr class="border-2 rounded-xl mb-10">
     <slot />

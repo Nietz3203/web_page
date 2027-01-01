@@ -1,0 +1,24 @@
+---
+import { Image } from "astro:assets";
+import spinobj from "../assets/icons/spinobj.png";
+---
+
+<Image src={spinobj} alt="" width="100" height="100" class="spinobj" />
+
+<script>
+  const imgs = document.querySelectorAll<HTMLElement>(".spinobj");
+  let ticking = false;
+
+  window.addEventListener("scroll", () => {
+    if (ticking) return;
+    ticking = true;
+
+    requestAnimationFrame(() => {
+      const deg = window.scrollY * 0.5;
+      imgs.forEach((img) => {
+        img.style.transform = `rotate(${deg}deg)`;
+      });
+      ticking = false;
+    });
+  }, { passive: true });
+</script>
