@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Header from "../components/Header.astro";
 import Hamburger from "../components/Hamburger.astro";
+import LangSwitch from "../components/LangSwitch.astro";
 import Footer from "../components/Footer.astro";
 
 const { pageTitle } = Astro.props;
@@ -14,10 +15,16 @@ const { pageTitle } = Astro.props;
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} >
     <title>{pageTitle}</title>
+    <script is:inline>
+      const lang = localStorage.getItem("lang") || "ja";
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang;
+    </script>
   </head>
   <body class="top">
     <Header />
     <Hamburger />
+    <LangSwitch />
     <h1 class="pageTitle">{pageTitle}</h1>
     <hr class="border-2 rounded-xl mb-10">
     <slot />

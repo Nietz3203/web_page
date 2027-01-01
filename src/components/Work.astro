@@ -1,12 +1,23 @@
 ---
 import { Image } from "astro:assets"
-const { title, image, date, pageurl } = Astro.props;
+const { title, image, date, pageurl, ja, en } = Astro.props;
 
-const html = await Astro.slots.render('default');
+// ja/en が無ければ、今までどおりスロットの中身を使う
+const slotText = Astro.slots.has('default')
+    ? (await Astro.slots.render('default')).replace(/<[^>]*>?/gm, '').trim()
+    : "";
 
-const plainText = html.replace(/<[^>]*>?/gm, '').trim();
-const firstLeter = plainText.charAt(0);
-const remainingText = plainText.slice(1);
+const split = (text: string) => {
+    const t = text.trim();
+    return { first: t.charAt(0), rest: t.slice(1) };
+};
+
+const descs = (ja || en)
+    ? [
+        { lang: "ja", ...split(ja ?? "") },
+        { lang: "en", ...split(en ?? "") },
+    ]
+    : [{ lang: undefined, ...split(slotText) }];
 ---
 
 <div class="work">
@@ -18,9 +29,11 @@ const remainingText = plainText.slice(1);
         <a href={pageurl} class="work-image">
             <Image class="w-80" src={image} alt={title}/>
         </a>
-        <p class="drop-cap-text w-80">
-            <span class="first-letter">{firstLeter}</span>
-            {remainingText}
-        </p>
+        {descs.map((d) => (
+            <p class="drop-cap-text w-80" data-lang-text={d.lang}>
+                <span class="first-letter">{d.first}</span>
+                <Fragment set:html={d.rest} />
+            </p>
+        ))}
     </div>
 </div>

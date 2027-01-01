@@ -22,7 +22,7 @@
 }
 
 @font-face {
-  font-family: NotoSerif;
+  font-family: "NotoSerif";
   src: url("../assets/fonts/NotoSerifJP-VariableFont_wght.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
@@ -90,12 +90,12 @@ h1 {
 
 
 h2 {
-  font-family: "Cprime";
+  font-family: "Cprime", "NotoSerif", sans-serif;
   font-size: 1.3rem;
 }
 
 p {
-  font-family: "Cprime", sans-serif;
+  font-family: "Cprime", "NotoSerif", sans-serif;
 }
 
 .little-header {
@@ -178,6 +178,7 @@ p {
   height: 5rem;
   background-color: #d2e8ff;
   padding-left: 0.2rem;
+  padding-top: 0.3rem;
   overflow-wrap: break-word;
 }
 
@@ -195,6 +196,22 @@ p {
     border-radius: 5px;
     margin-bottom: 10px;
     background-color: #01003a;
+}
+
+html[data-lang="ja"] [data-lang-text="en"],
+html[data-lang="en"] [data-lang-text="ja"] {
+  display: none;
+}
+
+html[data-lang="ja"] [data-set-lang="ja"],
+html[data-lang="en"] [data-set-lang="en"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+[data-lang-text="ja"],
+.drop-cap-text[data-lang-text="ja"] {
+  line-height: 1.8;
 }
 
 .work {

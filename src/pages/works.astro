@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Work from "../components/Work.astro";
+import T from "../components/T.astro";
 
 import SOIImage from "../assets/images/ShootingOverIt.png"
 import M3PImage from "../assets/images/Matching3Puzzle.png"
@@ -12,21 +13,16 @@ const pageTitle = "Works";
 ---
 
 <BaseLayout pageTitle={pageTitle}>
-  <p>These are my works in my whole life.</p>
-  <p>Some of these are uncompleted...</p>
-  <p>Don't expect too much.</p>
+  <p><T ja="私がこれまでに作ってきた作品のほぼ全てです。<br>一部の作品は未完成のままですが…。<br>期待はしすぎないでね。" en="These are my works in my whole life.<br>Some of these are uncompleted...<br>Don't expect too much." /></p>
   <div>
     <Work
       title="Shooting Over It"
       image={SOIImage}
       date="2025-5-15"
       pageurl="https://unityroom.com/games/shootingoverit"
-    >
-    This game is my first work which upload to UnityRoom.
-    Click to shot, WASD to moving.
-    Very simple... but also very frustratable.
-    As you expected, inspired by "Getting Over It".
-    </Work>
+      ja="初めてUnityRoomにアップロードした作品。クリックで射撃、WASDで移動。非常にシンプル…でも非常にフラストレーションが溜まる。予想通り、“Getting Over It”に影響を受けています。"
+      en="This game is my first work which upload to UnityRoom.<br>Click to shot, WASD to moving.<br>Very simple... but also very frustratable.<br>As you expected, inspired by “Getting Over It”."
+    />
     <Work
       title="Matching 3 Puzzle"
       image={M3PImage}

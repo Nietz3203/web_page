@@ -1,0 +1,46 @@
+---
+import { Image } from "astro:assets";
+import lang_icon_ja from "../assets/icons/lang_icon_ja.png";
+import lang_icon_en from "../assets/icons/lang_icon_en.png";
+---
+
+<div class="lang-switch">
+  <button type="button" data-set-lang="ja"><Image src={lang_icon_ja} alt="日本語" width="36" height="36" /></button>
+  <button type="button" data-set-lang="en"><Image src={lang_icon_en} alt="English" width="36" height="36" /></button>
+</div>
+
+<script>
+  document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lang = btn.getAttribute("data-set-lang");
+      if (!lang) return;
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang;
+      localStorage.setItem("lang", lang);
+    });
+  });
+</script>
+
+<style>
+  .lang-switch {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+
+  .lang-switch button {
+    padding: 0;
+    cursor: pointer;
+    opacity: 0.4;
+    transition: opacity 0.2s;
+  }
+
+  .lang-switch button:hover {
+    opacity: 0.8;
+  }
+
+  :global(html[data-lang="ja"]) [data-set-lang="ja"],
+  :global(html[data-lang="en"]) [data-set-lang="en"] {
+    opacity: 1;
+  }
+</style>

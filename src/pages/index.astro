@@ -1,10 +1,14 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro"
 import LargeNavigation from "../components/LargeNavigation.astro"
+import T from "../components/T.astro"
 const pageTitle = "Home"
-const captionAbout = "A casual intro to me — consider it my personal README."
-const captionWorks = "My whole works!\n Most of them made by Unity."
-const captionUsefulPages = "A collection of useful pages, including some that helped me out a lot while I was building things."
+const captionAbout_ja = "簡単な自己紹介 ── README的な感じ。\nこのページが始まったばかりの頃の、初々しい文が掲載されています。"
+const captionAbout_en = "A casual intro to me — consider it my personal README."
+const captionWorks_ja = "私の人生で作ってきたゲームたち。\nそのほとんどはUnityで制作しています。"
+const captionWorks_en = "Games I have created in my life.\nMost of them are made with Unity."
+const captionUsefulPages_ja = "ゲーム制作に役立つ便利なページのまとめ。\n私が制作中に参考にしたページも含まれています。"
+const captionUsefulPages_en = "A collection of useful pages for game development.\nIncludes pages I referred to during my own projects."
 ---
 
 <BaseLayout pageTitle={pageTitle}>
@@ -12,14 +16,14 @@ const captionUsefulPages = "A collection of useful pages, including some that he
   <div class="band-area">
     <p>(^^)</p>
   </div>
-  <h2>Welcome to my website!</h2>
+  <h2>ようこそ！ Welcome to my website!</h2>
   <p>This page started in 2025-12-22.</p>
   <!-- <hr class="border-1 border-indigo-900 rounded-full"> -->
   <div class="block content-center">
     <div class="block">
-      <LargeNavigation head="About" caption={captionAbout} link="../about"/>
-      <LargeNavigation head="Works" caption={captionWorks} link="../works"/>
-      <LargeNavigation head="Useful Pages" caption={captionUsefulPages} link="../useful-pages"/>
+      <LargeNavigation head="About" caption_ja={captionAbout_ja} caption_en={captionAbout_en} link="../about"/>
+      <LargeNavigation head="Works" caption_ja={captionWorks_ja} caption_en={captionWorks_en} link="../works"/>
+      <LargeNavigation head="Useful Pages" caption_ja={captionUsefulPages_ja} caption_en={captionUsefulPages_en} link="../useful-pages"/>
     </div>
   </div>
 </BaseLayout>

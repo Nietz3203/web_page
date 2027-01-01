@@ -1,5 +1,6 @@
 ---
-const { head, caption, link } = Astro.props;
+import T from "./T.astro";
+const { head, caption_ja, caption_en, link } = Astro.props;
 ---
 
 <div class="largeNav">
@@ -8,6 +9,6 @@ const { head, caption, link } = Astro.props;
     </a>
     <hr class="border-1">
     <div class="textbox">
-        <p>{caption}</p>
+        <p class="whitespace-pre-line"><T ja={caption_ja} en={caption_en} /></p>
     </div>
 </div>
