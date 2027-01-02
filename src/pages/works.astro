@@ -7,7 +7,9 @@ import SOIImage from "../assets/images/ShootingOverIt.png"
 import M3PImage from "../assets/images/Matching3Puzzle.png"
 import MImage from "../assets/images/M.png"
 import TEMImage from "../assets/images/THE_EYE_MACHINE.png"
-import AstroImage from "../assets/images/dummyimage.png"
+import SHOOT10Image from "../assets/images/shoot-10.png"
+import SHELLImage from "../assets/images/shell.gif"
+import TSUMISHIImage from "../assets/images/tsumishi.png"
 
 const pageTitle = "Works";
 ---
@@ -16,24 +18,42 @@ const pageTitle = "Works";
   <p><T ja="私がこれまでに作ってきた作品のほぼ全てです。<br>一部の作品は未完成のままですが…。<br>期待はしすぎないでね。" en="These are my works in my whole life.<br>Some of these are uncompleted...<br>Don't expect too much." /></p>
   <div>
     <Work
-      title="Shooting Over It"
-      image={SOIImage}
-      date="2025-5-15"
-      pageurl="https://unityroom.com/games/shootingoverit"
-      ja="初めてUnityRoomにアップロードした作品。クリックで射撃、WASDで移動。非常にシンプル…でも非常にフラストレーションが溜まる。予想通り、“Getting Over It”に影響を受けています。"
-      en="This game is my first work which upload to UnityRoom.<br>Click to shot, WASD to moving.<br>Very simple... but also very frustratable.<br>As you expected, inspired by “Getting Over It”."
-    />
-    <Work
-      title="Matching 3 Puzzle"
-      image={M3PImage}
-      date="2025-5-25"
-      pageurl="https://unityroom.com/games/m3p"
+      title="TSUMISHI"
+      image={TSUMISHIImage}
+      date="2026-11-26"
+      pageurl="https://nietz3203.itch.io/tsumishi"
+      ja="大学2年の後半、ゲームジャム「つむ」で制作した作品。Godotの普及やらAIの隆盛やらでゲーム業界が賑わう中、Claudeを活用してかつて諦めたLÖVEで開発をしてみようと試みた。実際コーディングはほぼClaudeに頼んで作成した。初めてitch.ioにアップロードした作品でもある。とはいえこれを書いている今は、Anthropicは右肩下がり気味です。"
+      en="I made this one for a game jam with the theme “つむ” (tsumu), in the second half of my second year of university. With Godot catching on, AI booming, and the game dev world buzzing in general, I figured I'd use Claude to take another shot at LÖVE, a framework I'd given up on in the past. Honestly, Claude did almost all of the actual coding. It's also the first game I ever uploaded to itch.io. That said, as I write this, Anthropic seems to be on a bit of a downward slide."
     >
-    So-called "practice work". (Not that it's anything fancy...)
-    I researched how to make games in Unity through videos
-    and created this by imitating what I saw.
-    Since I was still getting used to Unity at the time,
-    even this alone felt revolutionary to me.
+    
+    </Work>
+    <Work
+      title="SHELL - META.CRACKING"
+      image={SHELLImage}
+      date="2026-11-2"
+      pageurl="https://unityroom.com/games/shell_metacracking"
+      ja="謎解きゲームをずっと作りたいと思っていた。Loreleiを模倣もとい参考としつつ、独自の要素である「リブート」を用いたループパズルを制作した。まだ未完成だが、半年くらいかけて制作したためかなり思い入れのある作品。“THE EYE MACHINE”からつながっているような、そうでないような気がするが、こんな感じの世界観の作品はいつか究め、完成させたい。"
+      en="I'd always wanted to make a puzzle game. Copying (ahem, *taking inspiration from*) Lorelei, I built a loop-based puzzle game around a mechanic of my own called “Reboot”. It's still unfinished, but I spent about half a year on it, so it means a lot to me. It may or may not be connected to “THE EYE MACHINE”, but someday I'd like to really master this kind of world and see a game like this through to the end."
+    >
+
+    </Work>
+    <Work
+      title="SHOOT 10"
+      image={SHOOT10Image}
+      date="2026-6-11"
+      pageurl="https://unityroom.com/games/shoot_10"
+      ja="所属サークルである Amusement Creators 内で開催されたゲームジャム「足し算」で制作した作品。単にスコアなどを加算するという意味に加え、“シューティング”+“ブラックジャック”という発想も込められている。確か一週間くらいで制作したと思うが、個人的にはゲーム性を意外とよく気に入っている。"
+      en="I made this one for a game jam held within my university club, Amusement Creators, with the theme “Addition”. Besides the obvious sense of adding up your score and so on, there's another idea baked in: “shooter”+ “blackjack.” I think it took me about a week to make, and I actually like how it plays more than I expected to."
+    >
+    
+    </Work>
+    <Work
+      title="THE EYE MACHINE - demo"
+      image={TEMImage}
+      date="2026-1-16"
+      pageurl="https://the-eye-machine.netlify.app/"
+    >
+    Dummy!
     </Work>
     <Work
       title="M."
@@ -49,12 +69,24 @@ const pageTitle = "Works";
     Looking at it now, I think, “Man, I was really trying back then.”
     </Work>
     <Work
-      title="THE EYE MACHINE - demo"
-      image={TEMImage}
-      date="2026-1-16"
-      pageurl="https://the-eye-machine.netlify.app/"
+      title="Matching 3 Puzzle"
+      image={M3PImage}
+      date="2025-5-25"
+      pageurl="https://unityroom.com/games/m3p"
     >
-    Dummy!
+    So-called "practice work". (Not that it's anything fancy...)
+    I researched how to make games in Unity through videos
+    and created this by imitating what I saw.
+    Since I was still getting used to Unity at the time,
+    even this alone felt revolutionary to me.
     </Work>
+    <Work
+      title="Shooting Over It"
+      image={SOIImage}
+      date="2025-5-15"
+      pageurl="https://unityroom.com/games/shootingoverit"
+      ja="初めてUnityRoomにアップロードした作品。クリックで射撃、WASDで移動。非常にシンプル…でも非常にフラストレーションが溜まる。予想通り、“Getting Over It”に影響を受けています。"
+      en="This game is my first work which upload to UnityRoom.<br>Click to shot, WASD to moving.<br>Very simple... but also very frustratable.<br>As you expected, inspired by “Getting Over It”."
+    />
   </div>
 </BaseLayout>
